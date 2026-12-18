@@ -5,38 +5,72 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Siebe Leysen</title>
   <meta name="description" content="Siebe Leysen, PhD in electrical engineering. Background and projects.">
+  <meta name="theme-color" content="#fbfbfd" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <main>
-    <header>
-      <h1>Siebe Leysen</h1>
-      <p class="lead">Electrical engineer with a PhD, building software for the things I enjoy.</p>
-      <p class="links"><a href="https://github.com/SiebeLeysen">GitHub</a> · <a href="https://www.linkedin.com/in/siebeleysen">LinkedIn</a></p>
-    </header>
+  <header class="nav">
+    <div class="nav-inner">
+      <a class="brand" href="./">Siebe Leysen</a>
+      <nav aria-label="Sections">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
 
-    <section>
-      <h2>About</h2>
-      <p>I hold a PhD in electrical engineering. Outside of work I write software for my own hobbies,
-        starting with AstroTimeline, a desktop app for keeping track of astrophotography.</p>
+  <main>
+    <section class="hero">
+      <p class="eyebrow reveal">Electrical engineer · PhD</p>
+      <h1 class="reveal">Hi, I'm Siebe.</h1>
+      <p class="lead reveal">I build software for the things I enjoy.</p>
+      <div class="ctas reveal">
+        <a class="pill" href="#projects">See my projects</a>
+        <a class="link" href="https://www.linkedin.com/in/siebeleysen">LinkedIn <span aria-hidden="true">›</span></a>
+      </div>
     </section>
 
-    <section>
-      <h2>Projects</h2>
-      <!-- To add a project: copy one <a class="card"> block and change the link, icon and text.
+    <section id="about" class="about reveal">
+      <p class="eyebrow">About</p>
+      <p class="statement">I hold a PhD in electrical engineering. Outside of work I write software for my own hobbies, <span class="soft">starting with AstroTimeline, a desktop app for keeping track of astrophotography.</span></p>
+    </section>
+
+    <section id="projects">
+      <div class="section-head reveal">
+        <p class="eyebrow">Projects</p>
+        <h2>Things I've made.</h2>
+      </div>
+
+      <!-- To add a project: copy an <a class="project"> block and change the link, image and text.
            A project with its own Pages site lives at https://siebeleysen.github.io/<repo>/ -->
-      <div class="cards">
-        <a class="card" href="/AstroTimeline/">
-          <img src="astrotimeline-icon.png" alt="" width="56" height="56">
-          <div>
-            <h3>AstroTimeline</h3>
-            <p>A desktop app for astrophotographers: photos, sessions, targets, gear and the sky's events on one timeline.</p>
-            <span class="tag">macOS · Windows</span>
-          </div>
-        </a>
+      <a class="project night reveal" href="/AstroTimeline/">
+        <div class="project-text">
+          <img class="project-icon" src="astrotimeline-icon.png" alt="" width="64" height="64">
+          <h3>AstroTimeline</h3>
+          <p class="tagline">Your night sky. <span>On one timeline.</span></p>
+          <p class="desc">A desktop app for astrophotographers: photos, sessions, targets, gear and the sky's events in one journal on your computer.</p>
+          <p class="meta">macOS · Windows · Free and open source</p>
+          <span class="more">Learn more <span aria-hidden="true">›</span></span>
+        </div>
+        <div class="project-shot">
+          <img src="astrotimeline-timeline.jpg" alt="AstroTimeline's timeline in dark mode" width="1600" height="1000" loading="lazy">
+        </div>
+      </a>
+    </section>
+
+    <section id="contact" class="contact reveal">
+      <h2>Say hello.</h2>
+      <p class="lead">Find me on LinkedIn or GitHub.</p>
+      <div class="ctas">
+        <a class="pill" href="https://www.linkedin.com/in/siebeleysen">LinkedIn</a>
+        <a class="pill ghost" href="https://github.com/SiebeLeysen">GitHub</a>
       </div>
     </section>
   </main>
+
   <footer><p>© Siebe Leysen</p></footer>
+  <script src="site.js" defer></script>
 </body>
 </html>
